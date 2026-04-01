@@ -24,3 +24,18 @@
 * uso de JSON
 * teste no navegador 
 
+## Rotas
+GET -> listarProdutos, buscarProdutoPorId
+POST -> criarProduto
+PUT -> atualizarProduto
+DELETE -> deletarProduto
+
+[Frontend] -> [Backend]
+[Backend] -> [Frontend]
+
+## Controllers
+listarProdutos 
+buscarProdutoPorId
+criarProduto
+atualizarProduto
+deletarProduto
